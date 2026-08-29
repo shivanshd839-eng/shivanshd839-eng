@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Shivansh Dubey 👋
 
-<!--
-**shivanshd839-eng/shivanshd839-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | C++ | Python | DSA | Full Stack Development
 
-Here are some ideas to get you started:
+I'm a B.Tech Computer Science and Engineering student at Lovely Professional University, focused on building a strong foundation in software development and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 B.Tech CSE student at Lovely Professional University
+- 💻 Aspiring Software Engineer
+- 🌱 Currently learning Data Structures & Algorithms and Full Stack Development
+- 🐍 Working with Python and C++
+- 🚀 Focused on improving my problem-solving and development skills
+- 🎯 Goal: Build strong software engineering skills and work on real-world projects
+
+## 🛠️ Skills
+
+- C++
+- Python
+- Data Structures & Algorithms
+- Object-Oriented Programming (OOP)
+- Full Stack Development
+
+## 📚 Currently Learning
+
+- Data Structures & Algorithms
+- Full Stack Development
+- Software Development Fundamentals
+
+## 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/shivansh-dubey-9928b437b/
